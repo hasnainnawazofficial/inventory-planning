@@ -1,0 +1,6 @@
+{
+  "name": "FMCG Demand Forecasting & Inventory Optimization",
+  "description": "Machine learning based demand forecasting and inventory optimization planner for the FMCG industry, with ready-to-deploy Streamlit Cloud code.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
